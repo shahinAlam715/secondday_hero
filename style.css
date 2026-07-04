@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,li, a{
+    list-style: none;
+    text-decoration: none;
+}
+
+#ami{
+    font-size: 56px;
+    font-weight: bold;
+    text-align: center;
+    color: blue;
+}
+
+.shahin{
+    background-image: url(images/man.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    margin: 64px;
+    padding: 10px;
+    border: 20px solid rgb(140, 0, 255);
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+   box-shadow: 30px 20px 20px 30px red;
+}
+.shahi{
+    height: 600px;
+   background-image: url(images/flag.png);
+   background-repeat: no-repeat;
+   background-size: cover;
+    border: 20px dashed rgb(0, 255, 42);
+    padding: 10px;
+    margin: 64px;
+      border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+
+h4{
+    color: yellow;
+    font-size: 46px;
+}
+p{
+    font-size: 30px;
+    color: rgb(255, 187, 0);
+}
